@@ -4,7 +4,7 @@ template:
   versionLabel: v1
   type: MonitoredService
   projectIdentifier: sandeepttestQA
-  orgIdentifier: default
+  orgIdentifier: dd
   tags: {}
   spec:
     serviceRef: cvexampleapp
