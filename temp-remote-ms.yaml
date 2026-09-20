@@ -1,0 +1,44 @@
+template:
+  name: mms
+  identifier: mms
+  versionLabel: v1
+  type: MonitoredService
+  projectIdentifier: sandeepttestQA
+  orgIdentifier: default
+  tags: {}
+  spec:
+    serviceRef: cvexampleapp
+    environmentRef: aa
+    type: Application
+    sources:
+      healthSources:
+        - type: Prometheus
+          identifier: css
+          name: css
+          spec:
+            connectorRef: account.promeopa
+            feature: apm
+            metricDefinitions:
+              - metricName: Prometheus Metric
+                identifier: prometheus_metric
+                serviceFilter: []
+                isManualQuery: true
+                query: <+input>
+                envFilter: []
+                additionalFilters: []
+                groupName: g
+                sli:
+                  enabled: false
+                analysis:
+                  riskProfile:
+                    riskCategory: Performance_ResponseTime
+                    thresholdTypes:
+                      - ACT_WHEN_HIGHER
+                  liveMonitoring:
+                    enabled: false
+                  deploymentVerification:
+                    enabled: true
+                    serviceInstanceFieldName: code
+            metricPacks:
+              - identifier: Custom
+                metricThresholds: []
