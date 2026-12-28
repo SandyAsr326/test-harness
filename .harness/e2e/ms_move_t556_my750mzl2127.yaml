@@ -1,0 +1,12 @@
+monitoredService:
+  orgIdentifier: default
+  projectIdentifier: sandeepttestQA
+  identifier: ms_move_t556_my750mzl2127
+  name: ms_move_t556_my750mzl2127
+  type: Application
+  serviceRef: ms_move_t556_my750mzl2127_svc
+  environmentRef: ms_move_t556_my750mzl2127_env
+  environmentRefList:
+  - ms_move_t556_my750mzl2127_env
+  sources: {}
+  enabled: false
