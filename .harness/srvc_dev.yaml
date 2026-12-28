@@ -1,0 +1,66 @@
+monitoredService:
+  orgIdentifier: default
+  projectIdentifier: sandeepttestQA
+  identifier: srvc_dev
+  name: srvc_dev
+  type: Application
+  description: ""
+  serviceRef: srvc
+  environmentRef: dev
+  environmentRefList:
+  - dev
+  sources:
+    healthSources:
+    - name: chs11
+      identifier: chs
+      type: CustomHealthMetric
+      spec:
+        connectorRef: customhealthmock
+        metricDefinitions:
+        - identifier: CustomHealth_Metric
+          metricName: CustomHealth Metric
+          riskProfile:
+            category: Performance
+            metricType: OTHER
+            riskCategory: Performance_Other
+            thresholdTypes:
+            - ACT_WHEN_HIGHER
+          analysis:
+            liveMonitoring:
+              enabled: false
+            deploymentVerification:
+              enabled: true
+              serviceInstanceMetricPath: "$.[*].['metricPath']"
+            riskProfile:
+              category: Performance
+              metricType: OTHER
+              riskCategory: Performance_Other
+              thresholdTypes:
+              - ACT_WHEN_HIGHER
+          sli:
+            enabled: false
+          requestDefinition:
+            urlPath: metrics
+            requestBody: "{\"start\":start_time,\"end\":end_time}"
+            method: POST
+            startTimeInfo:
+              placeholder: start_time
+              timestampFormat: SECONDS
+              customTimestampFormat: ""
+            endTimeInfo:
+              placeholder: end_time
+              timestampFormat: SECONDS
+              customTimestampFormat: ""
+          queryType: HOST_BASED
+          metricResponseMapping:
+            metricValueJsonPath: "$.[*].['metricValues'].[*].['value']"
+            timestampJsonPath: "$.[*].['metricValues'].[*].['startTimeInMillis']"
+            serviceInstanceJsonPath: "$.[*].['metricPath']"
+            serviceInstanceListJsonPath: $
+            relativeMetricListJsonPath: "['metricValues']"
+            relativeTimestampJsonPath: "['startTimeInMillis']"
+            relativeMetricValueJsonPath: "['value']"
+            relativeServiceInstanceValueJsonPath: "['metricPath']"
+            timestampFormat: ms
+          groupName: cc1
+  enabled: false
