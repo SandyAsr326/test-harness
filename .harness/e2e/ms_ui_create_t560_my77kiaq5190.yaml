@@ -1,0 +1,13 @@
+monitoredService:
+  orgIdentifier: default
+  projectIdentifier: sandeepttestQA
+  identifier: ms_ui_create_t560_my77kiaq5190_svc_ms_ui_create_t560_my77kiaq5190_env
+  name: ms_ui_create_t560_my77kiaq5190_svc_ms_ui_create_t560_my77kiaq5190_env
+  type: Application
+  description: ""
+  serviceRef: ms_ui_create_t560_my77kiaq5190_svc
+  environmentRef: ms_ui_create_t560_my77kiaq5190_env
+  environmentRefList:
+  - ms_ui_create_t560_my77kiaq5190_env
+  sources: {}
+  enabled: false
