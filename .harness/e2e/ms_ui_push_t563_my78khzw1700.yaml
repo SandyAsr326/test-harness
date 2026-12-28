@@ -1,0 +1,13 @@
+monitoredService:
+  orgIdentifier: default
+  projectIdentifier: sandeepttestQA
+  identifier: ms_ui_push_t563_my78khzw1700
+  name: ms_ui_push_t563_my78khzw1700
+  type: Application
+  description: before
+  serviceRef: ms_ui_push_t563_my78khzw1700_svc
+  environmentRef: ms_ui_push_t563_my78khzw1700_env
+  environmentRefList:
+  - ms_ui_push_t563_my78khzw1700_env
+  sources: {}
+  enabled: false
