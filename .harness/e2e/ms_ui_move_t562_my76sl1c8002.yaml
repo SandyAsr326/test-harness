@@ -1,0 +1,12 @@
+monitoredService:
+  orgIdentifier: default
+  projectIdentifier: sandeepttestQA
+  identifier: ms_ui_move_t562_my76sl1c8002
+  name: ms_ui_move_t562_my76sl1c8002
+  type: Application
+  serviceRef: ms_ui_move_t562_my76sl1c8002_svc
+  environmentRef: ms_ui_move_t562_my76sl1c8002_env
+  environmentRefList:
+  - ms_ui_move_t562_my76sl1c8002_env
+  sources: {}
+  enabled: false
