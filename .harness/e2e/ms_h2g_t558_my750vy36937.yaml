@@ -1,0 +1,13 @@
+monitoredService:
+  orgIdentifier: default
+  projectIdentifier: sandeepttestQA
+  identifier: ms_h2g_t558_my750vy36937
+  name: ms_h2g_t558_my750vy36937
+  type: Application
+  description: e2e-original
+  serviceRef: ms_h2g_t558_my750vy36937_svc
+  environmentRef: ms_h2g_t558_my750vy36937_env
+  environmentRefList:
+  - ms_h2g_t558_my750vy36937_env
+  sources: {}
+  enabled: false
