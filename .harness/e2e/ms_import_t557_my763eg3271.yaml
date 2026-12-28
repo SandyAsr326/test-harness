@@ -1,0 +1,12 @@
+monitoredService:
+  orgIdentifier: default
+  projectIdentifier: sandeepttestQA
+  identifier: ms_import_t557_my763eg3271
+  name: ms_import_t557_my763eg3271
+  type: Application
+  serviceRef: ms_import_t557_my763eg3271_svc
+  environmentRef: ms_import_t557_my763eg3271_env
+  environmentRefList:
+  - ms_import_t557_my763eg3271_env
+  sources: {}
+  enabled: false
