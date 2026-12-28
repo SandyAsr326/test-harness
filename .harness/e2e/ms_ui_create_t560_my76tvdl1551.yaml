@@ -1,0 +1,13 @@
+monitoredService:
+  orgIdentifier: default
+  projectIdentifier: sandeepttestQA
+  identifier: ms_ui_create_t560_my76tvdl1551_svc_ms_ui_create_t560_my76tvdl1551_env
+  name: ms_ui_create_t560_my76tvdl1551_svc_ms_ui_create_t560_my76tvdl1551_env
+  type: Application
+  description: ""
+  serviceRef: ms_ui_create_t560_my76tvdl1551_svc
+  environmentRef: ms_ui_create_t560_my76tvdl1551_env
+  environmentRefList:
+  - ms_ui_create_t560_my76tvdl1551_env
+  sources: {}
+  enabled: false
