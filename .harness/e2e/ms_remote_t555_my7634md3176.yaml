@@ -1,0 +1,12 @@
+monitoredService:
+  orgIdentifier: default
+  projectIdentifier: sandeepttestQA
+  identifier: ms_remote_t555_my7634md3176
+  name: ms_remote_t555_my7634md3176
+  type: Application
+  serviceRef: ms_remote_t555_my7634md3176_svc
+  environmentRef: ms_remote_t555_my7634md3176_env
+  environmentRefList:
+  - ms_remote_t555_my7634md3176_env
+  sources: {}
+  enabled: false
