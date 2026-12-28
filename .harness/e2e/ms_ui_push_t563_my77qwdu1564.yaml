@@ -4,7 +4,7 @@ monitoredService:
   identifier: ms_ui_push_t563_my77qwdu1564
   name: ms_ui_push_t563_my77qwdu1564
   type: Application
-  description: before
+  description: after
   serviceRef: ms_ui_push_t563_my77qwdu1564_svc
   environmentRef: ms_ui_push_t563_my77qwdu1564_env
   environmentRefList:
