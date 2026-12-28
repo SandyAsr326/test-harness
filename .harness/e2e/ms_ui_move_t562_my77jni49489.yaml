@@ -1,0 +1,12 @@
+monitoredService:
+  orgIdentifier: default
+  projectIdentifier: sandeepttestQA
+  identifier: ms_ui_move_t562_my77jni49489
+  name: ms_ui_move_t562_my77jni49489
+  type: Application
+  serviceRef: ms_ui_move_t562_my77jni49489_svc
+  environmentRef: ms_ui_move_t562_my77jni49489_env
+  environmentRefList:
+  - ms_ui_move_t562_my77jni49489_env
+  sources: {}
+  enabled: false
