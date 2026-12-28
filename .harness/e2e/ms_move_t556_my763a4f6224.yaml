@@ -1,0 +1,12 @@
+monitoredService:
+  orgIdentifier: default
+  projectIdentifier: sandeepttestQA
+  identifier: ms_move_t556_my763a4f6224
+  name: ms_move_t556_my763a4f6224
+  type: Application
+  serviceRef: ms_move_t556_my763a4f6224_svc
+  environmentRef: ms_move_t556_my763a4f6224_env
+  environmentRefList:
+  - ms_move_t556_my763a4f6224_env
+  sources: {}
+  enabled: false
