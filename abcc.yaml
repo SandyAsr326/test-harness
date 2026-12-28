@@ -26,7 +26,7 @@ monitoredService:
             metricType: RESP_TIME
             riskCategory: Performance_ResponseTime
             thresholdTypes:
-            - ACT_WHEN_HIGHER
+            - ACT_WHEN_LOWER
           analysis:
             liveMonitoring:
               enabled: false
@@ -38,7 +38,7 @@ monitoredService:
               metricType: RESP_TIME
               riskCategory: Performance_ResponseTime
               thresholdTypes:
-              - ACT_WHEN_HIGHER
+              - ACT_WHEN_LOWER
           sli:
             enabled: false
           query: "(sum(rate(http_server_request_duration_seconds_count{k8s_namespace_name=\"\
