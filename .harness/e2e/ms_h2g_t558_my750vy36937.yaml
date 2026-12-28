@@ -4,7 +4,7 @@ monitoredService:
   identifier: ms_h2g_t558_my750vy36937
   name: ms_h2g_t558_my750vy36937
   type: Application
-  description: e2e-original
+  description: e2e-edited-in-harness
   serviceRef: ms_h2g_t558_my750vy36937_svc
   environmentRef: ms_h2g_t558_my750vy36937_env
   environmentRefList:
