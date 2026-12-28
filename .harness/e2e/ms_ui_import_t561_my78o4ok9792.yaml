@@ -1,0 +1,13 @@
+monitoredService:
+  orgIdentifier: default
+  projectIdentifier: sandeepttestQA
+  identifier: ms_ui_import_t561_my78o4ok9792
+  name: ms_ui_import_t561_my78o4ok9792
+  type: Application
+  description: seeded for import
+  serviceRef: ms_ui_import_t561_my78o4ok9792_svc
+  environmentRef: ms_ui_import_t561_my78o4ok9792_env
+  environmentRefList:
+  - ms_ui_import_t561_my78o4ok9792_env
+  sources: {}
+  enabled: false
