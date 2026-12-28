@@ -1,0 +1,13 @@
+monitoredService:
+  orgIdentifier: default
+  projectIdentifier: sandeepttestQA
+  identifier: ms_ui_create_t560_my771hsn6628_svc_ms_ui_create_t560_my771hsn6628_env
+  name: ms_ui_create_t560_my771hsn6628_svc_ms_ui_create_t560_my771hsn6628_env
+  type: Application
+  description: ""
+  serviceRef: ms_ui_create_t560_my771hsn6628_svc
+  environmentRef: ms_ui_create_t560_my771hsn6628_env
+  environmentRefList:
+  - ms_ui_create_t560_my771hsn6628_env
+  sources: {}
+  enabled: false
